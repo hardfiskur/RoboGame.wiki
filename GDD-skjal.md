@@ -1,0 +1,1 @@
+[Skjal hér](https://docs.google.com/document/d/1Ux__cFJkPyd_pKXspCeeh935cQPHG42505oUcPzUl60/edit?usp=sharing)
