@@ -1,1 +1,1 @@
-[25. sept. - 15. okt.](https://github.com/hardfiskur/RoboGame/blob/version-1/Clockify_Summary_Report_09_25_2019-10_15_2019 (1).pdf)
+[25. sept. - 15. okt.](https://github.com/hardfiskur/RoboGame/blob/version-1/Clockify_Summary_Report_09_25_2019-10_15_2019%20(1).pdf)
