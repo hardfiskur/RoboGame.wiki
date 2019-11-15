@@ -4,4 +4,4 @@
 
 15. nóv.
 
-[![](http://img.youtube.com/vi/5GaKRzl87fo/0.jpg)](https://youtu.be/5GaKRzl87fo)
+[![](http://img.youtube.com/vi/MYhYHgXt-LU/0.jpg)](https://youtu.be/MYhYHgXt-LU)
