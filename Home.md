@@ -12,3 +12,6 @@ Hér er haldið utan um öll gögn sem tengjast þróun leiksins
 Ég endaði þeð því að skipta tungli í 4 hluta eftir því hvort y og x voru í plús eða mínus(-x,y|x,y|x,-y|-x,-y). Svo fann ég á hvorum hluta player stendur á, og hvorum hluta enemy stendur á. Ef enemy stendur á hluta vinstrameginn við player, fer enemy til hægri, og ef enemy er hægrameginn fer hann til vinstri, en ef enemy er á sama hluta og player eru notaðar gráður, sem virka vel á svona litlu svæði og ekki á heilum hring.
 
   Bætti svo við energy sem fer niður ef notað er power-ups, og fer upp ef engin power-up eru í notkun.
+
+## Hvað var næst?
+  Ég átti eftir að bæta helling við leikinn. Sprites, Hljóð. En aðalega almenn virkni sem mig langaði mest að halda áfram með. Fleiri enemies hefði mátt bæta, klára power-ups. og gera leikinn að einhverju sem hægt er að spila.
