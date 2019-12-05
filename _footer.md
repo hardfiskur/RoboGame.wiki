@@ -1,0 +1,1 @@
+Sigmar, Leikjaforritun II, Tölvubraut, Tækniskólinn.
